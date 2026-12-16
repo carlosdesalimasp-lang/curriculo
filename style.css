@@ -1,0 +1,19 @@
+
+:root{--navy:#143d59;--teal:#0e7a6b;--ink:#24313a;--muted:#5b6b76;--bg:#f4f7f8;--card:#fff;--line:#dbe6ea}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:var(--teal);font-weight:650;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{width:min(1040px,92vw);margin:0 auto;padding:28px 0 56px}
+nav{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:8px 0 28px;flex-wrap:wrap}
+.brand{font-weight:850;color:var(--navy);font-size:1.05rem}.links{display:flex;gap:18px;flex-wrap:wrap}
+.hero{background:linear-gradient(135deg,var(--navy),#0d5c63);color:#fff;border-radius:24px;padding:42px;box-shadow:0 18px 45px rgba(20,61,89,.18)}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;margin:0 0 12px}.hero p{max-width:760px;font-size:1.08rem;color:#e6f2f2}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:800;color:#8fe3d2}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-block;background:#fff;color:var(--navy);padding:11px 18px;border-radius:999px}.btn.secondary{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.65)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 8px 24px rgba(20,61,89,.06)}
+.card h2,.card h3{color:var(--navy);margin-top:0}.muted{color:var(--muted)}
+.tags{display:flex;gap:8px;flex-wrap:wrap}.tag{background:#e7f3f1;color:#075e52;border-radius:999px;padding:4px 10px;font-size:.86rem;font-weight:700}
+section{margin-top:34px}h2.section{color:var(--navy);font-size:1.7rem}
+.video{aspect-ratio:16/9;width:100%;border:0;border-radius:18px;background:#000}
+footer{margin-top:42px;color:var(--muted);border-top:1px solid var(--line);padding-top:20px}
+@media(max-width:640px){.hero{padding:28px 22px}}

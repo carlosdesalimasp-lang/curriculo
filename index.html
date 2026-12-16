@@ -1,57 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Carlos De Sá Lima — Currículo</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: system-ui, sans-serif; }
-        body {
-            background: linear-gradient(135deg, #0f172a, #1e40af);
-            min-height: 100vh;
-            color: white;
-            padding: 2rem;
-        }
-        .container { max-width: 900px; margin: 0 auto; }
-        h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
-        .subtitulo { color: #bfdbfe; margin-bottom: 3rem; }
-        .cards { display: grid; gap: 1.5rem; }
-        .card {
-            background: rgba(255,255,255,0.1);
-            border-radius: 16px;
-            padding: 2rem;
-            transition: transform 0.3s;
-            text-decoration: none;
-            color: white;
-            cursor: pointer;
-        }
-        .card:hover {
-            transform: translateY(-5px);
-            background: rgba(255,255,255,0.18);
-        }
-        .card h2 { margin-bottom: 0.5rem; }
-        .card p { color: #bfdbfe; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Currículo — Carlos de Sá Lima</title>
+<meta name="description" content="Carlos de Sá Lima — estudante de Engenharia da Computação, técnico em Redes, com experiência em telecom e projetos em desenvolvimento e dados.">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <div class="container">
-        <h1>🎓 Carlos De Sá Lima</h1>
-        <p class="subtitulo">Engenharia da Computação — UNIVESP | Jacareí-SP</p>
-        
-        <div class="cards">
-            <a href="assets/curriculo.pdf" class="card">
-                <h2>📋 Currículo</h2>
-                <p>Dados profissionais, formação e competências</p>
-            </a>
-            <a href="apresentacao.html" class="card">
-                <h2>🎬 Apresentação</h2>
-                <p>Vídeo e mensagem de apresentação</p>
-            </a>
-            <a href="oportunidades.html" class="card">
-                <h2>📊 Acompanhamento de Vagas</h2>
-                <p>Dashboard com processos seletivos e oportunidades</p>
-            </a>
-        </div>
-    </div>
-</body>
-</html>
+<body><main class="wrap">
+<nav><a class="brand" href="index.html">Carlos de Sá Lima</a>
+<div class="links"><a href="index.html">Início</a><a href="projetos.html">Projetos</a><a href="apresentacao.html">Apresentação</a><a href="curriculo.html">Currículo</a></div></nav>
+
+<header class="hero">
+<div class="eyebrow">Engenharia da Computação · Desenvolvimento · Dados · Redes</div>
+<h1>Carlos de Sá Lima</h1>
+<p>Estudante do 9º período de Engenharia da Computação na UNIVESP e técnico em Redes de Computadores, com experiência prática em telecomunicações e fibra óptica. Busco meu primeiro estágio para aplicar programação, dados e infraestrutura na resolução de problemas reais.</p>
+<div class="actions"><a class="btn" href="curriculo.html">Ver currículo</a><a class="btn secondary" href="projetos.html">Ver projetos</a><a class="btn secondary" href="apresentacao.html">Assistir apresentação</a></div>
+</header>
+
+<section><h2 class="section">Perfil</h2><div class="grid">
+<article class="card"><h3>Formação</h3><p><strong>Engenharia da Computação — UNIVESP</strong><br>9º período · conclusão prevista para 2027</p><p><strong>Técnico em Redes de Computadores — ETEC</strong><br>2020–2021</p></article>
+<article class="card"><h3>Experiência</h3><p><strong>Telecom — Ability</strong><br>Nov/2024 a fev/2026</p><p class="muted">Instalação e manutenção de redes de fibra óptica, diagnóstico de conectividade e atuação com infraestrutura de telecomunicações.</p></article>
+<article class="card"><h3>Disponibilidade</h3><p>Estágio ou CLT, presencial ou híbrido com deslocamento de até 100 km de Jacareí/SP, ou remoto.</p></article>
+</div></section>
+
+<section><h2 class="section">Competências</h2><div class="card"><div class="tags">
+<span class="tag">Python</span><span class="tag">Java</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Excel</span>
+<span class="tag">HTML/CSS/JavaScript</span><span class="tag">Vue</span><span class="tag">Redes</span><span class="tag">Linux</span><span class="tag">Git/GitHub</span>
+<span class="tag">Docker</span><span class="tag">Fundamentos de Cloud</span>
+</div></div></section>
+
+<section><h2 class="section">Projetos em destaque</h2><div class="grid">
+<article class="card"><h3>Dashboard de vagas</h3><p>Aplicação web com filtros e gráficos para acompanhar oportunidades por área e formato de trabalho.</p><a href="projetos.html#dashboard">Conhecer o projeto</a></article>
+<article class="card"><h3>Sistema de Veículos</h3><p>Sistema de cadastro desenvolvido em Java.</p><a href="https://github.com/carlosdesalimasp-lang">Ver no GitHub</a></article>
+<article class="card"><h3>Algoritmo Floyd-Warshall</h3><p>Implementação em Python de caminhos mínimos em grafos.</p><a href="https://github.com/carlosdesalimasp-lang">Ver no GitHub</a></article>
+</div></section>
+
+<footer>Jacareí/SP · <a href="mailto:carlosdesalimasp@gmail.com">carlosdesalimasp@gmail.com</a> · <a href="https://www.linkedin.com/in/carlosdesalima/">LinkedIn</a> · <a href="https://github.com/carlosdesalimasp-lang">GitHub</a></footer>
+</main></body></html>
